@@ -11,7 +11,7 @@ dependencies = [
     "fastapi[standard]>=0.162.3",
     "fastembed>=0.7.4",
     "google-genai>=3.3.0",
-    "langchain>=1.4.9",
+    "langchain[mcp]>=1.4.9",
     "langchain-community>=0.4.2",
     "langchain-core>=1.7.6",
     "langchain-google-genai>=4.4.3",
@@ -24,6 +24,7 @@ dependencies = [
     "pydantic-settings>=2.16.2",
     "pypdf>=6.21.4",
     "qdrant-client>=1.20.0",
+    "langchain-mcp-adapters>=0.3.1",
 ]
 
 [tool.uv]
@@ -31,3 +32,8 @@ dependencies = [
 constraint-dependencies = [
     "onnxruntime<1.24; sys_platform == 'darwin' and platform_machine == 'x86_64'",
 ]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+] 

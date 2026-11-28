@@ -1,0 +1,5 @@
+# Fixes for running postgres-mcp 0.3.0 through uvx (used by step1.py)
+# pglast 7.2 was removed from PyPI; 7.25 is the same series.
+pglast==7.25
+# postgres-mcp imports mcp.server.fastmcp, which only exists in mcp 1.x.
+mcp<2
