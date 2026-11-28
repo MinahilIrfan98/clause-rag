@@ -1,4 +1,5 @@
 from langchain.chat_models import init_chat_model
+
 # from langchain_core.language_models.chat_models import BaseChatModel
 from langchain_core.language_models import BaseChatModel
 
@@ -12,6 +13,7 @@ def get_chat_model(settings: Settings) -> BaseChatModel:
         api_key=settings.chat_api_key,
         # temperature=settings.chat_temperature,
     )
+
 
 def get_fallback_model(settings: Settings):
     pass

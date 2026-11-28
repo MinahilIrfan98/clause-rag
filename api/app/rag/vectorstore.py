@@ -1,6 +1,6 @@
-from langchain_qdrant import QdrantVectorStore, RetrievalMode, FastEmbedSparse
+from langchain_qdrant import FastEmbedSparse, QdrantVectorStore, RetrievalMode
 
-from app.core.config import Settings, get_qdrant_client, get_embeddings
+from app.core.config import Settings, get_embeddings, get_qdrant_client
 
 
 def get_vector_store(settings: Settings) -> QdrantVectorStore:
@@ -16,5 +16,5 @@ def get_vector_store(settings: Settings) -> QdrantVectorStore:
         sparse_embedding=FastEmbedSparse(model_name="Qdrant/bm25"),
         retrieval_mode=RetrievalMode.HYBRID,
         vector_name="dense",
-        sparse_vector_name="sparse"
+        sparse_vector_name="sparse",
     )
